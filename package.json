@@ -1,0 +1,15 @@
+{
+  "name": "portal-io-mcp",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Portable setup and verification packet for the Portal.io documentation MCP server.",
+  "type": "module",
+  "scripts": {
+    "install:codex": "./scripts/install-codex-portal-mcp.sh",
+    "verify": "node ./scripts/verify-portal-mcp.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
